@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-To-Speech</title>
+</head>
+
+<body>
+    <!-- So the div classes should expand and show the content in each of them-->
+    <div id="side-bar">
+        <div id="side-content">
+            <div id="logo">
+                <p>*Logo goes here*</p>
+            </div>
+            
+            <h1>TOOLS</h1>
+                <p>Text to Speech</p>
+                <p>Reading Assistant</p>
+                <p>Writing Assistant</p>
+                <details>
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="StudyBuddy" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                    <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                    <li><a href="#">Chat Assistant</a></li>
+                    <li><a href="#">FlashCards</a></li>
+                    <li><a href="#">Quizzez</a></li>
+                    </ul>
+                    </nav>
+                </details>
+
+        </div>
+    </div>
+
+    <div id="content">
+        <!-- Expand this for the rest to come out -->
+         <!-- This is the Nav bar-->
+        <div id="navbar"> <!-- OMO JUST TRY TO DO THE SIDEBAR IDEK IF IT SHOULD GO BEFORE OR AFTER THE CONTENT, SO DO WHATS BEST FOR U-->
+        
+            <h1>Hello, User!</h1><p>Pick a tool to start</p>
+            
+            <div id="icons-head">
+                <p>Settings</p>
+                <p>Theme</p>
+
+                <details>
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Profile" style="border-radius: 50%;">
+                    </summary>
+                <nav>
+                    <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                    <li><a href="#">My Profile</a></li>
+                    <li><a href="#">Logout</a></li>
+                    </ul>
+                </nav>
+                </details>
+            </div>
+        </div>
+
+        <div id="main-content">
+            <h1>Text to Speech Learning Hub</h1>
+
+            <div id="upload-space-hidden"><!--When the file is dragged into here, it reveals the content of the document-->
+                <p>Click to Upload or drag and drop</p>
+            </div>
+
+            <div id="upload-space-shown">
+                <!--The window to play and pause the audio is here-->
+                <div id="window-content">
+                    <!--THe document should start displaying inside the windows-->
+                </div>
+                
+            </div>
+
+            <div id="right-sidebar">
+                <!--Arrow here for opening sidebar. It should be hidden...-->
+                <h1>Tools</h1><!--Bookmark should go here as well as the right arrow-->
+                
+                <details><!--Voice Options dropdown-->
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Voice Option" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                        <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                        <li>Alex</li>
+                        <li>Nadia</li>
+                        <li>Jake</li>
+                        </ul>
+                    </nav>
+                </details>
+                <details><!--Speed Options-->
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Speed" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                        <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                        <li>0.75x</li>
+                        <li>1.0x</li>
+                        <li>1.25x</li>
+                        <li>1.5x</li>
+                        <li>2.0x</li>
+                        </ul>
+                    </nav>
+                </details>
+                <details><!--Reading Options dropdown-->
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Reading Options" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                        <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                        <li>Word by Word</li>
+                        <li>Line by line</li>
+                        </ul>
+                    </nav>
+                </details>
+                    <p>Dim surrounding text</p><!--THis should be toggleable-->
+                    <p>Tinted Background</p><!--Tints the background,a clickable text activator-->
+                    <p>Hightlight Color</p><!--Same option as before, only highlights text-->
+            </div>
+
+            <div id="end-right-sidebar">
+                <button class="btn">
+                    <p>Export Audio (MP3)</p>
+                </button>
+            </div>
+
+            <p>Document uploaded</p>
+            <div id="footer-content">
+        
+                <div id="footer-doc">
+                    <a href="#document" target="_blank">Document Name</a>
+                     <div class="btn" id="end-btn">
+                        Submit
+                     </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+</body>
+
+</html>

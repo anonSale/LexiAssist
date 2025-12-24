@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writing Assistant</title>
+</head>
+
+<body>
+    <!-- So the div classes should expand and show the content in each of them-->
+    <div id="side-bar">
+        <div id="side-content">
+            <div id="logo"><!--Logo is here-->
+                <p>*Logo goes here*</p>
+            </div>
+            
+            <h1>TOOLS</h1>
+                <p>Text to Speech</p>
+                <p>Reading Assistant</p>
+                <p>Writing Assistant</p>
+                <details>
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="StudyBuddy" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                    <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                    <li><a href="#">Chat Assistant</a></li>
+                    <li><a href="#">FlashCards</a></li>
+                    <li><a href="#">Quizzez</a></li>
+                    </ul>
+                    </nav>
+                </details>
+
+        </div>
+    </div>
+
+    <div id="content">
+        <!-- Expand this for the rest to come out -->
+         <!-- This is the Nav bar-->
+        <div id="navbar">
+            <h1>Reading Assistant</h1>
+            
+            <div id="icons-head">
+                <p>Settings</p>
+                <p>Theme</p>
+
+                <details>
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Profile" style="border-radius: 50%;">
+                    </summary>
+                <nav>
+                    <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                    <li><a href="#">My Profile</a></li>
+                    <li><a href="#">Logout</a></li>
+                    </ul>
+                </nav>
+                </details>
+            </div>
+        </div>
+
+        <div id="main-content">
+
+            <div id="reading-card">
+                <!--Image goes here, before text to the left-->
+                <h2>Reading Assistant</h2>
+                <p>Study with confidence as words are simplified into bits</p>
+            </div>
+
+            <div id="upload-space-hidden"><!--When the file is dragged into here, it reveals the content of the document-->
+                <p>Click to Upload or drag and drop</p>
+            </div>
+
+            <div id="upload-space-shown">
+                <!--This is the space for the window-->
+                <div id="window-content">
+                    <!--The document should start displaying inside the windows-->
+                </div>
+                
+            </div>
+
+            <div id="right-sidebar">
+                <!--Arrow here for opening sidebar. It should be hidden...-->
+                <h1>Tools</h1><!--Bookmark should go here as well as the right arrow-->
+                
+                <details><!--Font Choice dropdown-->
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Font Choice" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                        <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                        <li>Scrutinized</li><!--Shows the meaning under here-->
+                        <li>Synonyms</li><!--Shows the related synonmys here-->
+                        </ul>
+                    </nav>
+                </details>
+                <details><!--Spacing Options-->
+                    <summary style="list-style: none; cursor: pointer;">
+                        <img src="#" alt="Spacing" style="border-radius: 50%;">
+                    </summary>
+                    <nav>
+                        <ul style="list-style: none; padding: 10px; border: 1px solid #ccc; width: 120px;">
+                        <li>< Letter ></li>
+                        <li>< Word ></li>
+                        <li>< Line ></li>
+                        </ul>
+                    </nav>
+                </details>
+
+                <p>Dim surrounding text</p><!--THis should be toggleable-->
+                <p>Tinted Background</p><!--Tints the background,a clickable text activator-->
+                <p>Hightlight Color</p><!--Same option as before, only highlights text-->
+
+                <button class="btn">
+                    <p>Summarize text</p>
+                </button>
+
+                <h1>Vocab list</h1>
+                <p>Scrutinized</p>
+                <p>Antisemitic</p>
+                <p>Nationalist</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+</body>
+
+</html>
